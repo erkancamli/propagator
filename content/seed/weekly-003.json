@@ -1,0 +1,219 @@
+{
+ "kind": "weekly",
+ "id": "003",
+ "status": "published",
+ "date": "2026-12-01",
+ "range": [
+  "2026-11-28",
+  "2026-12-01"
+ ],
+ "title": {
+  "en": "First docs for traders"
+ },
+ "dek": {
+  "en": "Optimum drafts the manual for its trading feeds, the network holds its pace and the first round of the Regional Battle begins."
+ },
+ "note": {
+  "en": [
+   "This is a short issue: three days have passed since the last one. In that time Optimum's trading product, announced only by name a week ago, got its first written pages.",
+   "The pages are not live yet and the product page still says coming soon, so treat what follows as a preview. On the network, the numbers barely moved, and in the community the Regional Battle moved from rules to play."
+  ]
+ },
+ "tldr": {
+  "en": [
+   "A pull request in Optimum's public docs adds pages for Optimum for Traders, with a Hyperliquid market data feed and a Robinhood Chain sequencer feed. It was still open on 1 December.",
+   "Over the week to 1 December, 92.1% of blocks reached Optimum's gateways first, by 229 ms. The stake behind them held at about 3.43 million ETH.",
+   "The first round of the Optimum Regional Battle was set to open on 30 November, with five regions competing for 15 TurboCards over two rounds."
+  ]
+ },
+ "stories": [
+  {
+   "tag": "launch",
+   "title": {
+    "en": "Optimum for Traders gets its first pages"
+   },
+   "body": {
+    "en": "Optimum has started writing the manual for its trading product. A pull request opened on 27 November in its public docs repository adds a section for Optimum for Traders built around two data feeds: Hyperliquid market data and the Robinhood Chain sequencer feed. According to the automated review summary on the request, the pages cover regional WebSocket endpoints, authentication with a key kept in a file, compression and message formats, along with a Go client, a command line tool called hlfeed and a Python quick start. The request was still open and not merged on 1 December. Optimum's product page still lists Optimum for Traders as coming soon and describes it as a network that delivers signal sooner to inform trading strategy. There is no price or launch date yet."
+   },
+   "claim": "company",
+   "sources": [
+    [
+     "getoptimum/docs pull request 72",
+     "https://github.com/getoptimum/docs/pull/72"
+    ],
+    [
+     "Optimum product page",
+     "https://www.getoptimum.xyz/product"
+    ]
+   ],
+   "art": {
+    "type": "network",
+    "seed": "s1-traders-docs",
+    "nodes": 24
+   }
+  },
+  {
+   "tag": "network",
+   "title": {
+    "en": "Mainnet holds its pace"
+   },
+   "body": {
+    "en": "Across 50,290 slots from 24 November to 1 December, 92.1% of blocks reached Optimum's gateways before public observers running the standard network, by a median of 229 ms. The spread between the first and the slowest arrival was 180.9 ms on mump2p against 387.6 ms without it, 2.14 times tighter. These figures compare Optimum's own gateways with public Xatu observers; this week there were 334 gateways and 188 observers, a few more of each than a week earlier. Stake behind the gateways stood at 3.43 million ETH on 1 December, 0.5% below a week earlier and about 2.4 times launch day."
+   },
+   "claim": "company",
+   "sources": [
+    [
+     "Optimum Hub",
+     "https://hub.getoptimum.xyz"
+    ],
+    [
+     "Propagator weekly numbers",
+     "https://propagator.news/weekly/003/#numbers"
+    ]
+   ],
+   "art": {
+    "type": "bars",
+    "items": [
+     {
+      "date": "2026-10-21",
+      "v": 1.42,
+      "show": {
+       "n": 1.42,
+       "d": 2,
+       "unit": "M ETH"
+      }
+     },
+     {
+      "date": "2026-11-24",
+      "v": 3.44,
+      "show": {
+       "n": 3.44,
+       "d": 2,
+       "unit": "M ETH"
+      }
+     },
+     {
+      "date": "2026-12-01",
+      "v": 3.43,
+      "show": {
+       "n": 3.43,
+       "d": 2,
+       "unit": "M ETH"
+      },
+      "hot": true
+     }
+    ],
+    "max": 4
+   }
+  },
+  {
+   "tag": "community",
+   "title": {
+    "en": "The Regional Battle begins"
+   },
+   "body": {
+    "en": "The Optimum Regional Battle moved from announcement to play. As community members kept reminding each other on X under #optimumregionalbattle, round one was set to open on 30 November: five regions, two rounds and 15 TurboCards for the most active. One post credited the community's own tools, from a daily news digest and a propagation simulator to a tower defence game and an archive of the weekly role calls. The rules, from the Observer role to the two tweets in #community-tweets, are in last week's issue."
+   },
+   "sources": [
+    [
+     "ekinoks_26 on X, via KuCoin, 26 Nov 2026",
+     "https://www.kucoin.com/news/community/OPT/6b087d78fe5fdf0007d57cea"
+    ],
+    [
+     "Chidimm06 on X, via KuCoin, 26 Nov 2026",
+     "https://www.kucoin.com/news/community/OPT/6b07b3ea9f9fb00007f767b7"
+    ],
+    [
+     "Issue 002, the rules",
+     "https://propagator.news/weekly/002/"
+    ]
+   ]
+  }
+ ],
+ "pulse": {
+  "window": [
+   "2026-11-24",
+   "2026-12-01"
+  ],
+  "slots": 50290,
+  "spread": {
+   "mump": 180.9,
+   "lib": 387.6,
+   "factor": 2.14
+  },
+  "lead": 229,
+  "accel": 92.1,
+  "over4": {
+   "mump": 32,
+   "lib": 79,
+   "factor": 2.5
+  },
+  "stake": {
+   "now": 3426804,
+   "weekAgo": 3444283,
+   "launch": 1419082,
+   "day": "2026-12-01"
+  },
+  "observers": {
+   "gateways": 334,
+   "xatu": 188
+  },
+  "discord": {
+   "members": 40908,
+   "online": 2667
+  }
+ },
+ "roles": {
+  "items": [],
+  "note": {
+   "en": "No new role call has been posted since 23 November, when eleven members became Refined. The next one will appear here and on the register."
+  }
+ },
+ "builders": [],
+ "claims": [
+  {
+   "claim": {
+    "en": "Blocks arrive first 92.1% of the time"
+   },
+   "status": "company",
+   "note": {
+    "en": "Optimum's gateways against public Xatu observers, 24 November to 1 December, 50,290 slots."
+   }
+  },
+  {
+   "claim": {
+    "en": "Optimum for Traders delivers signal sooner"
+   },
+   "status": "company",
+   "note": {
+    "en": "Optimum's product page; the product is marked coming soon and no measurements have been published."
+   }
+  }
+ ],
+ "takePart": [
+  {
+   "text": {
+    "en": "Join the Regional Battle: take the Observer role, be active in your region's chat and post two tweets in #community-tweets."
+   },
+   "url": "https://discord.gg/getoptimum"
+  },
+  {
+   "text": {
+    "en": "Named in a role call? Your card is ready. Add your picture and share it."
+   },
+   "url": "/members/"
+  },
+  {
+   "text": {
+    "en": "Built something about Optimum? Send it in and it joins the community projects."
+   },
+   "url": "/submit/"
+  }
+ ],
+ "og": true,
+ "cover": {
+  "type": "network",
+  "seed": "cover-003",
+  "nodes": 64
+ }
+}
