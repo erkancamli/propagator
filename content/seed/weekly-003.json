@@ -164,10 +164,59 @@
   }
  },
  "roles": {
-  "items": [],
+  "items": [
+   {
+    "name": "arturnon99",
+    "role": "Refined"
+   },
+   {
+    "name": "Zion Oracle",
+    "role": "Refined"
+   },
+   {
+    "name": "Reyyin | SATPAM MUM",
+    "role": "Refined"
+   },
+   {
+    "name": "_Zk_",
+    "role": "Refined"
+   },
+   {
+    "name": "Binary Bard",
+    "role": "Refined"
+   },
+   {
+    "name": "arkkiee",
+    "role": "Refined"
+   },
+   {
+    "name": "Astator_Y ./",
+    "role": "Refined"
+   },
+   {
+    "name": "Raza",
+    "role": "Refined"
+   },
+   {
+    "name": "Boysun | MUM",
+    "role": "Refined"
+   },
+   {
+    "name": "Mrchuoi279",
+    "role": "Refined"
+   },
+   {
+    "name": "FuegoDev{mum ⚡ }",
+    "role": "Refined"
+   }
+  ],
   "note": {
-   "en": "No new role call has been posted since 23 November, when eleven members became Refined. The next one will appear here and on the register."
-  }
+   "en": "Flash posted this week's upgrades in the Optimum Discord on 1 December: eleven new Refined members. Every one of them now has a page and a card on the register."
+  },
+  "src": [
+   "Flash in the Optimum Discord, 1 Dec 2026",
+   "https://propagator.news/class/2026-12-01/"
+  ]
  },
  "builders": [],
  "claims": [
