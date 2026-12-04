@@ -317,6 +317,69 @@
     "ja": "どの地域にも巻き返しの2度目のチャンス"
    },
    "url": "https://discord.com/channels/1354818163879182519/1356459117362807004"
+  },
+  {
+   "id": "ru-ama",
+   "kind": "ama",
+   "every": 7,
+   "start": "2026-11-26T18:00Z",
+   "mins": 60,
+   "h": {
+    "en": "Russian community weekly AMA",
+    "tr": "Rus topluluğunun haftalık AMA’sı",
+    "vi": "AMA hằng tuần của cộng đồng Nga",
+    "id": "AMA mingguan komunitas Rusia",
+    "ru": "Еженедельное AMA русского сообщества",
+    "uk": "Щотижневе AMA російськомовної спільноти",
+    "ko": "러시아 커뮤니티 주간 AMA",
+    "hi": "रूसी कम्युनिटी का साप्ताहिक AMA",
+    "zh": "俄语社区每周 AMA",
+    "ja": "ロシアコミュニティの週例AMA"
+   },
+   "where": {
+    "en": "voice russia in the Discord, hosted by Mumbassador vssema",
+    "tr": "Discord’da voice russia kanalı, sunan Mumbassador vssema",
+    "vi": "Kênh voice russia trên Discord, dẫn dắt bởi Mumbassador vssema",
+    "id": "voice russia di Discord, dipandu Mumbassador vssema",
+    "ru": "voice russia в Discord, ведёт Mumbassador vssema",
+    "uk": "voice russia у Discord, веде Mumbassador vssema",
+    "ko": "Discord의 voice russia 채널, 진행 Mumbassador vssema",
+    "hi": "Discord के voice russia में, होस्ट Mumbassador vssema",
+    "zh": "在 Discord 的 voice russia 频道，主持人 Mumbassador vssema",
+    "ja": "Discordのvoice russiaにて、司会はMumbassadorのvssema"
+   },
+   "url": "https://x.com/vssema11/status/2128158087777292528"
+  },
+  {
+   "id": "id-santa",
+   "kind": "game",
+   "start": "2026-12-01T00:00Z",
+   "end": "2026-12-07T14:00Z",
+   "h": {
+    "en": "Santa’s Block Delivery challenge",
+    "tr": "Santa’s Block Delivery yarışması",
+    "vi": "Thử thách Santa’s Block Delivery",
+    "id": "Tantangan Santa’s Block Delivery",
+    "ru": "Конкурс Santa’s Block Delivery",
+    "uk": "Змагання Santa’s Block Delivery",
+    "ko": "Santa’s Block Delivery 챌린지",
+    "hi": "Santa’s Block Delivery चैलेंज",
+    "zh": "Santa’s Block Delivery 挑战赛",
+    "ja": "Santa’s Block Deliveryチャレンジ"
+   },
+   "where": {
+    "en": "Indonesian community, top 3 scores on the leaderboard win an Optimum T-shirt",
+    "tr": "Endonezya topluluğu, sıralamada en yüksek 3 skor birer Optimum tişörtü kazanıyor",
+    "vi": "Cộng đồng Indonesia, 3 điểm cao nhất trên bảng xếp hạng nhận áo thun Optimum",
+    "id": "Komunitas Indonesia, 3 skor tertinggi di leaderboard dapat kaos Optimum",
+    "ru": "Индонезийское сообщество, 3 лучших результата в таблице получают футболку Optimum",
+    "uk": "Індонезійська спільнота, 3 найкращі результати в таблиці отримують футболку Optimum",
+    "ko": "인도네시아 커뮤니티, 리더보드 상위 3명에게 Optimum 티셔츠",
+    "hi": "इंडोनेशियाई कम्युनिटी, लीडरबोर्ड के टॉप 3 स्कोर को Optimum टी-शर्ट",
+    "zh": "印尼社区，排行榜前 3 名各得一件 Optimum T 恤",
+    "ja": "インドネシアコミュニティ、ランキング上位3人にOptimumのTシャツ"
+   },
+   "url": "https://discord.com/channels/1354818163879182519/1413513944592551967/1577217650797314120"
   }
  ]
 }
