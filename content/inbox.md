@@ -43,3 +43,39 @@ MAY THE STRONGEST REGION WIN!
 https://discord.com/channels/1354818163879182519/1356459117362807004/1576734624892321984
 
 OPTIMUM REGIONAL BATTLE – ROUND 1 STARTS NOW! (already covered in issue 003)
+
+## 2026-11-25 10:03 UTC
+https://discord.com/channels/1354818163879182519/1356459117362807004/1575089547727867935
+
+OPTIMUM REGIONAL BATTLE IS COMING!
+It’s time to find out which region has the strongest community! 
+
+We’re launching the Optimum Regional Battle, a competition between our regional communities to see who can bring the most activity, engagement, and energy to the ecosystem.
+
+ THE REWARDS
+The TOP 5 most active regions will receive:
+Top 1 wins 5 turbocards
+... to
+Top 5 wins 1 turbocard
+to be distributed during their regional Mumbassador AMA or in the chat!
+
+THE COMPETITION
+We’ll have two separate rounds:
+ Round 1: November 30 – December 7
+ Round 2: December 14 – December 21
+Each round is a new opportunity for your region to prove itself and claim the rewards.
+
+HOW TO PARTICIPATE:
+
+be active in your regional community (general chat counts as regional channel aswell)
+hold the observer role
+post 2 tweets in ⁠👯│community-tweets about the battle or what excites you most about Optimum and tag us with #optimumregionalbattle or #optimumtech (⁠🔗│official-links for docs)
+bring your energy and help your region climb to the top!
+
+Our Mumbassadors will verify that the selected winners belong to their respective regions during the TurboCard raffles.
+
+ 5 REGIONS. 15 TURBOCARDS EACH. TWO BATTLES.
+Get your community together, show your regional pride, and let’s see who comes out on top!
+May the strongest region win. 
+
+@everyone

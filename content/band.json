@@ -164,37 +164,6 @@
    "url": "https://discord.com/channels/1354818163879182519/1413513944592551967"
   },
   {
-   "id": "karaoke-1121",
-   "kind": "karaoke",
-   "start": "2026-11-21T13:00Z",
-   "mins": 120,
-   "h": {
-    "en": "Karaoke Night: Vietnam, Türkiye and Pakistan",
-    "tr": "Karaoke Gecesi: Vietnam, Türkiye ve Pakistan",
-    "vi": "Đêm Karaoke: Việt Nam, Thổ Nhĩ Kỳ và Pakistan",
-    "id": "Malam Karaoke: Vietnam, Turki, dan Pakistan",
-    "ru": "Вечер караоке: Вьетнам, Турция и Пакистан",
-    "uk": "Вечір караоке: Вʼєтнам, Туреччина і Пакистан",
-    "ko": "노래방의 밤: 베트남, 튀르키예, 파키스탄",
-    "hi": "कराओके नाइट: वियतनाम, तुर्की और पाकिस्तान",
-    "zh": "卡拉 OK 之夜：越南、土耳其和巴基斯坦",
-    "ja": "カラオケナイト：ベトナム、トルコ、パキスタン"
-   },
-   "where": {
-    "en": "Vietnamese Voice stage, hosted by Cutie Quinn",
-    "tr": "Vietnamese Voice sahnesi, sunan Cutie Quinn",
-    "vi": "Sân khấu Vietnamese Voice, dẫn dắt bởi Cutie Quinn",
-    "id": "Panggung Vietnamese Voice, dipandu Cutie Quinn",
-    "ru": "Сцена Vietnamese Voice, ведущая Cutie Quinn",
-    "uk": "Сцена Vietnamese Voice, веде Cutie Quinn",
-    "ko": "Vietnamese Voice 무대, 진행 Cutie Quinn",
-    "hi": "Vietnamese Voice मंच, होस्ट Cutie Quinn",
-    "zh": "Vietnamese Voice 舞台，主持人 Cutie Quinn",
-    "ja": "Vietnamese Voiceステージ、司会はCutie Quinn"
-   },
-   "url": "https://x.com/PhucvinhN1965/status/2123688888917196904"
-  },
-  {
    "id": "karaoke-1128",
    "kind": "karaoke",
    "start": "2026-11-28T13:00Z",
@@ -255,6 +224,37 @@
     "ja": "Optimum for Tradersについて聞いてみよう"
    },
    "url": "https://x.com/get_optimum/status/2125246824923676737"
+  },
+  {
+   "id": "adfw-1207",
+   "kind": "event",
+   "start": "2026-12-07T04:00Z",
+   "end": "2026-12-10T19:00Z",
+   "h": {
+    "en": "Optimum team at Abu Dhabi Finance Week",
+    "tr": "Optimum ekibi Abu Dhabi Finance Week'te",
+    "vi": "Đội ngũ Optimum tại Abu Dhabi Finance Week",
+    "id": "Tim Optimum di Abu Dhabi Finance Week",
+    "ru": "Команда Optimum на Abu Dhabi Finance Week",
+    "uk": "Команда Optimum на Abu Dhabi Finance Week",
+    "ko": "Abu Dhabi Finance Week의 Optimum 팀",
+    "hi": "Abu Dhabi Finance Week में Optimum टीम",
+    "zh": "Optimum 团队在 Abu Dhabi Finance Week",
+    "ja": "Abu Dhabi Finance WeekにOptimumチーム"
+   },
+   "where": {
+    "en": "Muriel Médard, Sajida Zouarhi, Moritz Grundei and Gary Pike, keen to talk with latency sensitive traders",
+    "tr": "Muriel Médard, Sajida Zouarhi, Moritz Grundei ve Gary Pike, gecikmeye duyarlı işlem yapanlarla görüşmek istiyor",
+    "vi": "Muriel Médard, Sajida Zouarhi, Moritz Grundei và Gary Pike muốn gặp các trader nhạy với độ trễ",
+    "id": "Muriel Médard, Sajida Zouarhi, Moritz Grundei dan Gary Pike ingin ngobrol dengan trader yang peka latensi",
+    "ru": "Muriel Médard, Sajida Zouarhi, Moritz Grundei и Gary Pike ждут трейдеров, для которых важна задержка",
+    "uk": "Muriel Médard, Sajida Zouarhi, Moritz Grundei і Gary Pike чекають на трейдерів, для яких важлива затримка",
+    "ko": "Muriel Médard, Sajida Zouarhi, Moritz Grundei, Gary Pike가 지연에 민감한 트레이더를 만나고 싶어 합니다",
+    "hi": "Muriel Médard, Sajida Zouarhi, Moritz Grundei और Gary Pike लेटेंसी-संवेदनशील ट्रेडर्स से मिलना चाहते हैं",
+    "zh": "Muriel Médard、Sajida Zouarhi、Moritz Grundei 和 Gary Pike 期待与对延迟敏感的交易者交流",
+    "ja": "Muriel Médard、Sajida Zouarhi、Moritz Grundei、Gary Pikeが、レイテンシに敏感なトレーダーとの対話を歓迎"
+   },
+   "url": "https://x.com/get_optimum/status/2129025134048747770"
   },
   {
    "id": "battle-r1",
