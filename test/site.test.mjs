@@ -78,6 +78,11 @@ test('the announcement parser reads every archived post exactly like the seed', 
   }
 });
 
+test('the parser reads a plain "N new chronicler" line as a Chronicler block (8 Dec 2026 wording)', () => {
+  const r = parseAnnouncement('Flash, — 08.12.2026 01:38\nNew Week New Role Upgrades!\nWe got 2 new chronicler, congrats guys! New optimized roles will follow this year, stay tuned!!\n\n@BlockWeb ♾\n@Baster\n\nCongratulations to:\n\n@nozara\n@Freda\n\nYou have been upgraded to the @Refined role!');
+  assert.deepEqual(r.groups.map((g) => [g.role, g.names]), [['Chronicler', ['BlockWeb ♾', 'Baster']], ['Refined', ['nozara', 'Freda']]]);
+});
+
 test('editor adds a role call by pasting the announcement; members and cards follow', async () => {
   const store = memStore();
   const text = 'Flash ⚡ [MUM],  — 24.11.2026 22:10\nNew Week New Role Upgrades!\nThis week, we’re proud to introduce our next @Optimized\n\n@ecamli congrats!!!\n\nCongratulations to:\n\n@New Person \n@Yuvi \n\nYou have been upgraded to the @Refined role!';
