@@ -159,6 +159,68 @@
    "url": "https://discord.com/channels/1354818163879182519/1356459117362807004/1579435340815401063"
   },
   {
+   "id": "meshroute-1218",
+   "kind": "game",
+   "start": "2026-12-18T18:00Z",
+   "mins": 90,
+   "h": {
+    "en": "MeshRoute Arena sled race",
+    "tr": "MeshRoute Arena kızak yarışı",
+    "vi": "Đua xe trượt tuyết MeshRoute Arena",
+    "id": "Balapan kereta salju MeshRoute Arena",
+    "ru": "Гонки на санях в MeshRoute Arena",
+    "uk": "Гонки на санях у MeshRoute Arena",
+    "ko": "MeshRoute Arena 썰매 레이스",
+    "hi": "MeshRoute Arena स्लेज रेस",
+    "zh": "MeshRoute Arena 雪橇赛",
+    "ja": "MeshRoute Arenaそりレース"
+   },
+   "where": {
+    "en": "Ukrainian and Russian communities, on the browser game's New Year update, hosted by LarOs and Upson",
+    "tr": "Ukrayna ve Rus toplulukları, tarayıcı oyununun yılbaşı güncellemesinde; sunanlar LarOs ve Upson",
+    "vi": "Cộng đồng Ukraina và Nga, trên bản cập nhật năm mới của trò chơi trình duyệt, dẫn dắt bởi LarOs và Upson",
+    "id": "Komunitas Ukraina dan Rusia, di update tahun baru game browser ini, dipandu LarOs dan Upson",
+    "ru": "Украинское и русское сообщества, новогоднее обновление браузерной игры, ведут LarOs и Upson",
+    "uk": "Українська та російська спільноти, новорічне оновлення браузерної гри, ведуть LarOs та Upson",
+    "ko": "우크라이나·러시아 커뮤니티, 브라우저 게임의 새해 업데이트, 진행 LarOs·Upson",
+    "hi": "यूक्रेनी और रूसी कम्युनिटी, ब्राउज़र गेम के नए साल वाले अपडेट पर, होस्ट LarOs और Upson",
+    "zh": "乌克兰和俄罗斯社区，浏览器游戏的新年更新版，主持人 LarOs 和 Upson",
+    "ja": "ウクライナとロシアのコミュニティ、ブラウザゲームの新年アップデートで、司会はLarOsとUpson"
+   },
+   "url": "https://discord.com/channels/1354818163879182519/1413515509172928552/1583191109792698478"
+  },
+  {
+   "id": "jingle-1219",
+   "kind": "karaoke",
+   "start": "2026-12-19T13:00Z",
+   "mins": 120,
+   "h": {
+    "en": "Optimum Jingle Mic Night",
+    "tr": "Optimum Jingle Mic Night",
+    "vi": "Optimum Jingle Mic Night",
+    "id": "Optimum Jingle Mic Night",
+    "ru": "Optimum Jingle Mic Night",
+    "uk": "Optimum Jingle Mic Night",
+    "ko": "Optimum Jingle Mic Night",
+    "hi": "Optimum Jingle Mic Night",
+    "zh": "Optimum Jingle Mic Night",
+    "ja": "Optimum Jingle Mic Night"
+   },
+   "where": {
+    "en": "Christmas karaoke for every region on the Karaoke stage, hosted by Cutie Quinn and HanumD",
+    "tr": "Tüm bölgeler için Noel karaokesi, Karaoke sahnesinde; sunanlar Cutie Quinn ve HanumD",
+    "vi": "Karaoke Giáng sinh cho mọi khu vực trên sân khấu Karaoke, dẫn dắt bởi Cutie Quinn và HanumD",
+    "id": "Karaoke Natal untuk semua region di panggung Karaoke, dipandu Cutie Quinn dan HanumD",
+    "ru": "Рождественское караоке для всех регионов на сцене Karaoke, ведущие Cutie Quinn и HanumD",
+    "uk": "Різдвяне караоке для всіх регіонів на сцені Karaoke, ведучі Cutie Quinn і HanumD",
+    "ko": "모든 지역이 함께하는 크리스마스 노래방, Karaoke 무대, 진행 Cutie Quinn·HanumD",
+    "hi": "सभी क्षेत्रों के लिए क्रिसमस कराओके, Karaoke मंच पर, होस्ट Cutie Quinn और HanumD",
+    "zh": "所有地区一起参加的圣诞卡拉 OK，Karaoke 舞台，主持人 Cutie Quinn 和 HanumD",
+    "ja": "全地域参加のクリスマスカラオケ、Karaokeステージにて、司会はCutie QuinnとHanumD"
+   },
+   "url": "https://discord.com/channels/1354818163879182519/1413513944592551967/1582951695867187321"
+  },
+  {
    "id": "ru-ama",
    "kind": "ama",
    "every": 7,

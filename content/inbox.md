@@ -2,6 +2,43 @@
 
 Optimum Discord #announcements posts, copied word for word by the Tuesday and Friday task (which can read Discord) so the weekly issue task (which may not) can use them as sources. Newest first. Each entry: date (UTC), message link, full text. The weekly task reads this file; entries older than 30 days may be removed.
 
+## 2026-12-13 23:41 UTC
+https://discord.com/channels/1354818163879182519/1356459117362807004/1581818456347644018
+
+OPTIMUM REGIONAL BATTLE – ROUND 2 STARTS NOW!
+The battle isn’t over yet! A new round means a fresh opportunity for every region to step up, bring their communities together, and fight for the top spots!
+
+ ROUND 2 IS OFFICIALLY LIVE!
+ December 14 – December 21
+
+It’s time to bring even more activity, engagement, and energy to your regional communities. Every message counts, and every contribution can make a difference!
+
+ 15 TURBOCARDS ARE UP FOR GRABS!
+
+The TOP 5 most active regions will receive:
+
+ 1st Place – 5 TurboCards
+ 2nd Place – 4 TurboCards
+ 3rd Place – 3 TurboCards
+ 4th Place – 2 TurboCards
+ 5th Place – 1 TurboCard
+
+ HOW TO PARTICIPATE:
+
+
+Be active in your regional community (general chat counts as well!)
+Hold the Observer role.
+Post 2 tweets in ⁠👯│community-tweets about the battle or what excites you most about Optimum.
+Tag us using #optimumregionalbattle or #optimumtech.
+
+No matter how your region performed in Round 1, this is your chance to make a difference. Rally your community, encourage others to participate, and show everyone what your region is capable of!
+
+Who will take the crown this time? 
+
+ROUND 2 STARTS NOW. LET’S MAKE IT COUNT! 
+
+@everyone
+
 ## 2026-12-07 16:47 UTC
 https://discord.com/channels/1354818163879182519/1356459117362807004/1579539760689447033
 
