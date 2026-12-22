@@ -2,6 +2,37 @@
 
 Optimum Discord #announcements posts, copied word for word by the Tuesday and Friday task (which can read Discord) so the weekly issue task (which may not) can use them as sources. Newest first. Each entry: date (UTC), message link, full text. The weekly task reads this file; entries older than 30 days may be removed.
 
+## 2026-12-21 15:14 UTC
+https://discord.com/channels/1354818163879182519/1356459117362807004/1584589919597101141
+
+OPTIMUM REGIONAL BATTLE – FINAL RESULTS ARE IN!
+What a battle!  Our communities brought incredible energy, activity, and engagement throughout Round 2. After counting all activity, we’re excited to reveal the FINAL TOP 5 REGIONS!
+
+ FINAL LEADERBOARD
+
+ 1st – Turkish
+ 2nd – Hindi
+ 3rd – Nigerian
+ 4th – General
+ 5th – Indonesian 
+
+ WHAT’S NEXT?
+
+The Regional Battle has officially come to an end, and the TOP 5 regions have secured their spots for the rewards!
+
+ 15 TURBOCARDS WILL BE DISTRIBUTED TILL THE END OF THE YEAR! 
+
+More details will follow shortly.
+
+A huge congratulations to all the winning regions and an even bigger thank you to everyone who participated, supported their communities, and helped make this competition a success. 
+
+Whether you made it to the leaderboard or not, every contribution helped strengthen the Optimum ecosystem.
+
+ Thank you for bringing the competition to life!
+
+
+@everyone
+
 ## 2026-12-13 23:41 UTC
 https://discord.com/channels/1354818163879182519/1356459117362807004/1581818456347644018
 

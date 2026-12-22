@@ -1,38 +1,6 @@
 {
- "note": "Events for the band on the home page. Times are UTC. every: 7 repeats weekly from start. Use mins for length or end for a fixed end. Each h and where carries all ten languages.",
+ "note": "Events for the band on the home page. Times are UTC. every: 7 repeats weekly from start. skip lists UTC days (YYYY-MM-DD) a weekly entry does not happen. Use mins for length or end for a fixed end. Each h and where carries all ten languages.",
  "events": [
-  {
-   "id": "ua-ama",
-   "kind": "ama",
-   "every": 7,
-   "start": "2026-11-19T18:00Z",
-   "mins": 60,
-   "h": {
-    "en": "Weekly regional AMA",
-    "tr": "Haftalık bölge AMA’sı",
-    "vi": "AMA khu vực hằng tuần",
-    "id": "AMA regional mingguan",
-    "ru": "Еженедельное региональное AMA",
-    "uk": "Щотижневе регіональне AMA",
-    "ko": "주간 지역 AMA",
-    "hi": "साप्ताहिक क्षेत्रीय AMA",
-    "zh": "每周地区 AMA",
-    "ja": "週例の地域AMA"
-   },
-   "where": {
-    "en": "Hosted by Mumbassador samurai.itan, in the Discord",
-    "tr": "Discord'da, sunan Mumbassador samurai.itan",
-    "vi": "Trên Discord, dẫn dắt bởi Mumbassador samurai.itan",
-    "id": "Di Discord, dipandu Mumbassador samurai.itan",
-    "ru": "В Discord, ведёт Mumbassador samurai.itan",
-    "uk": "У Discord, веде Mumbassador samurai.itan",
-    "ko": "Discord에서, 진행 Mumbassador samurai.itan",
-    "hi": "Discord में, होस्ट Mumbassador samurai.itan",
-    "zh": "在 Discord，主持人 Mumbassador samurai.itan",
-    "ja": "Discordにて、司会はMumbassadorのsamurai.itan"
-   },
-   "url": "https://x.com/samurai_itan/status/2125637735230644417"
-  },
   {
    "id": "vn-ama",
    "kind": "ama",
@@ -95,37 +63,6 @@
     "ja": "Muriel Médard、Sajida Zouarhi、Moritz Grundei、Gary Pikeが、レイテンシに敏感なトレーダーとの対話を歓迎"
    },
    "url": "https://x.com/get_optimum/status/2129025134048747770"
-  },
-  {
-   "id": "battle-r1",
-   "kind": "battle",
-   "start": "2026-11-30T00:00Z",
-   "end": "2026-12-07T23:59Z",
-   "h": {
-    "en": "Regional Battle, round 1",
-    "tr": "Bölgeler Yarışı, 1. tur",
-    "vi": "Đấu khu vực, vòng 1",
-    "id": "Regional Battle, ronde 1",
-    "ru": "Битва регионов, раунд 1",
-    "uk": "Битва регіонів, раунд 1",
-    "ko": "지역 대항전 1라운드",
-    "hi": "क्षेत्रीय मुक़ाबला, पहला दौर",
-    "zh": "地区大战第一轮",
-    "ja": "地域対抗戦 第1ラウンド"
-   },
-   "where": {
-    "en": "The 5 most active regions win TurboCards, 5 for first place",
-    "tr": "En etkin 5 bölge TurboCards kazanıyor, birinciye 5 tane",
-    "vi": "5 khu vực sôi nổi nhất nhận TurboCards, hạng nhất được 5 thẻ",
-    "id": "5 wilayah paling aktif memenangkan TurboCards, juara pertama dapat 5",
-    "ru": "5 самых активных регионов получают TurboCards, за первое место 5",
-    "uk": "5 найактивніших регіонів отримують TurboCards, за перше місце 5",
-    "ko": "가장 활발한 5개 지역이 TurboCards를 받으며 1위는 5장",
-    "hi": "सबसे सक्रिय 5 क्षेत्र TurboCards जीतते हैं, पहले को 5",
-    "zh": "最活跃的 5 个地区赢取 TurboCards，第一名 5 张",
-    "ja": "最も活発な5地域がTurboCardsを獲得、1位は5枚"
-   },
-   "url": "https://discord.com/channels/1354818163879182519/1356459117362807004/1576734624892321984"
   },
   {
    "id": "battle-r2",
@@ -227,61 +164,95 @@
    "start": "2026-11-26T18:00Z",
    "mins": 60,
    "h": {
-    "en": "Russian community weekly AMA",
-    "tr": "Rus topluluğunun haftalık AMA’sı",
-    "vi": "AMA hằng tuần của cộng đồng Nga",
-    "id": "AMA mingguan komunitas Rusia",
-    "ru": "Еженедельное AMA русского сообщества",
-    "uk": "Щотижневе AMA російськомовної спільноти",
-    "ko": "러시아 커뮤니티 주간 AMA",
-    "hi": "रूसी कम्युनिटी का साप्ताहिक AMA",
-    "zh": "俄语社区每周 AMA",
-    "ja": "ロシアコミュニティの週例AMA"
+    "en": "Russian and Ukrainian weekly AMA",
+    "tr": "Rus ve Ukrayna topluluklarının haftalık AMA’sı",
+    "vi": "AMA hằng tuần của cộng đồng Nga và Ukraina",
+    "id": "AMA mingguan komunitas Rusia dan Ukraina",
+    "ru": "Еженедельное AMA русского и украинского сообществ",
+    "uk": "Щотижневе AMA російськомовної та української спільнот",
+    "ko": "러시아·우크라이나 커뮤니티 주간 AMA",
+    "hi": "रूसी और यूक्रेनी कम्युनिटी का साप्ताहिक AMA",
+    "zh": "俄语和乌克兰社区每周 AMA",
+    "ja": "ロシア・ウクライナコミュニティの週例AMA"
    },
    "where": {
-    "en": "voice russia in the Discord, hosted by Mumbassador vssema",
-    "tr": "Discord’da voice russia kanalı, sunan Mumbassador vssema",
-    "vi": "Kênh voice russia trên Discord, dẫn dắt bởi Mumbassador vssema",
-    "id": "voice russia di Discord, dipandu Mumbassador vssema",
-    "ru": "voice russia в Discord, ведёт Mumbassador vssema",
-    "uk": "voice russia у Discord, веде Mumbassador vssema",
-    "ko": "Discord의 voice russia 채널, 진행 Mumbassador vssema",
-    "hi": "Discord के voice russia में, होस्ट Mumbassador vssema",
-    "zh": "在 Discord 的 voice russia 频道，主持人 Mumbassador vssema",
-    "ja": "Discordのvoice russiaにて、司会はMumbassadorのvssema"
+    "en": "voice russia in the Discord, with Mumbassadors vssema and samurai.itan. No AMA on 24 December",
+    "tr": "Discord’da voice russia kanalı, Mumbassador’lar vssema ve samurai.itan ile. 24 Aralık’ta AMA yok",
+    "vi": "Kênh voice russia trên Discord, cùng các Mumbassador vssema và samurai.itan. Không có AMA ngày 24 tháng 12",
+    "id": "voice russia di Discord, bersama Mumbassador vssema dan samurai.itan. Tidak ada AMA pada 24 Desember",
+    "ru": "voice russia в Discord, с Mumbassador vssema и samurai.itan. 24 декабря AMA не будет",
+    "uk": "voice russia у Discord, з Mumbassador vssema і samurai.itan. 24 грудня AMA не буде",
+    "ko": "Discord의 voice russia 채널, Mumbassador vssema·samurai.itan 진행. 12월 24일은 AMA 없음",
+    "hi": "Discord के voice russia में, Mumbassador vssema और samurai.itan के साथ। 24 दिसंबर को AMA नहीं होगा",
+    "zh": "在 Discord 的 voice russia 频道，由 Mumbassador vssema 和 samurai.itan 主持。12 月 24 日暂停一次",
+    "ja": "Discordのvoice russiaにて、Mumbassadorのvssemaとsamurai.itanが担当。12月24日はお休み"
    },
-   "url": "https://x.com/vssema11/status/2128158087777292528"
+   "url": "https://x.com/vssema11/status/2133240932610781187",
+   "skip": [
+    "2026-12-24"
+   ]
   },
   {
-   "id": "id-santa",
+   "id": "id-roblox-1223",
    "kind": "game",
-   "start": "2026-12-01T00:00Z",
-   "end": "2026-12-07T14:00Z",
+   "start": "2026-12-23T13:00Z",
+   "mins": 120,
    "h": {
-    "en": "Santa’s Block Delivery challenge",
-    "tr": "Santa’s Block Delivery yarışması",
-    "vi": "Thử thách Santa’s Block Delivery",
-    "id": "Tantangan Santa’s Block Delivery",
-    "ru": "Конкурс Santa’s Block Delivery",
-    "uk": "Змагання Santa’s Block Delivery",
-    "ko": "Santa’s Block Delivery 챌린지",
-    "hi": "Santa’s Block Delivery चैलेंज",
-    "zh": "Santa’s Block Delivery 挑战赛",
-    "ja": "Santa’s Block Deliveryチャレンジ"
+    "en": "Indonesian community Roblox night",
+    "tr": "Endonezya topluluğunun Roblox gecesi",
+    "vi": "Đêm Roblox của cộng đồng Indonesia",
+    "id": "Malam Roblox komunitas Indonesia",
+    "ru": "Вечер Roblox индонезийского сообщества",
+    "uk": "Вечір Roblox індонезійської спільноти",
+    "ko": "인도네시아 커뮤니티 Roblox 나이트",
+    "hi": "इंडोनेशियाई कम्युनिटी की Roblox नाइट",
+    "zh": "印尼社区 Roblox 之夜",
+    "ja": "インドネシアコミュニティのRobloxナイト"
    },
    "where": {
-    "en": "Indonesian community, top 3 scores on the leaderboard win an Optimum T-shirt",
-    "tr": "Endonezya topluluğu, sıralamada en yüksek 3 skor birer Optimum tişörtü kazanıyor",
-    "vi": "Cộng đồng Indonesia, 3 điểm cao nhất trên bảng xếp hạng nhận áo thun Optimum",
-    "id": "Komunitas Indonesia, 3 skor tertinggi di leaderboard dapat kaos Optimum",
-    "ru": "Индонезийское сообщество, 3 лучших результата в таблице получают футболку Optimum",
-    "uk": "Індонезійська спільнота, 3 найкращі результати в таблиці отримують футболку Optimum",
-    "ko": "인도네시아 커뮤니티, 리더보드 상위 3명에게 Optimum 티셔츠",
-    "hi": "इंडोनेशियाई कम्युनिटी, लीडरबोर्ड के टॉप 3 स्कोर को Optimum टी-शर्ट",
-    "zh": "印尼社区，排行榜前 3 名各得一件 Optimum T 恤",
-    "ja": "インドネシアコミュニティ、ランキング上位3人にOptimumのTシャツ"
+    "en": "voice indonesia, 18 rounds on two maps, one of them secret, hosted by Dikzzy and Ell. 3 PFPs raffled",
+    "tr": "voice indonesia kanalında, biri gizli iki haritada 18 tur; sunanlar Dikzzy ve Ell. 3 PFP çekilişle verilecek",
+    "vi": "Kênh voice indonesia, 18 vòng trên hai bản đồ, một bản đồ bí mật, dẫn dắt bởi Dikzzy và Ell. Bốc thăm 3 PFP",
+    "id": "voice indonesia, 18 ronde di dua map, salah satunya rahasia, dipandu Dikzzy dan Ell. Raffle 3 PFP",
+    "ru": "voice indonesia, 18 раундов на двух картах, одна из них секретная, ведущие Dikzzy и Ell. Розыгрыш 3 PFP",
+    "uk": "voice indonesia, 18 раундів на двох мапах, одна з них секретна, ведучі Dikzzy і Ell. Розіграш 3 PFP",
+    "ko": "voice indonesia 채널, 비밀 맵 하나를 포함한 두 맵에서 18라운드, 진행 Dikzzy·Ell. PFP 3개 추첨",
+    "hi": "voice indonesia में, दो मैप पर 18 राउंड, जिनमें से एक सीक्रेट है, होस्ट Dikzzy और Ell। 3 PFP का रैफ़ल",
+    "zh": "在 voice indonesia 频道，两张地图共 18 轮，其中一张是秘密地图，主持人 Dikzzy 和 Ell。抽奖送出 3 个 PFP",
+    "ja": "voice indonesiaにて、うち1つは秘密のマップを含む2マップで18ラウンド、司会はDikzzyとEll。PFP 3点を抽選"
    },
-   "url": "https://discord.com/channels/1354818163879182519/1413513944592551967/1577217650797314120"
+   "url": "https://discord.com/channels/1354818163879182519/1413513944592551967/1584523094721171479"
+  },
+  {
+   "id": "xmas-memes-1225",
+   "kind": "event",
+   "start": "2026-12-25T14:00Z",
+   "mins": 60,
+   "h": {
+    "en": "Christmas meme contest: picking the winners",
+    "tr": "Noel mim yarışması: kazananlar seçiliyor",
+    "vi": "Cuộc thi meme Giáng sinh: chọn người thắng",
+    "id": "Lomba meme Natal: memilih pemenang",
+    "ru": "Рождественский конкурс мемов: выбираем победителей",
+    "uk": "Різдвяний конкурс мемів: обираємо переможців",
+    "ko": "크리스마스 밈 콘테스트: 우승자 선정",
+    "hi": "क्रिसमस मीम प्रतियोगिता: विजेताओं का चयन",
+    "zh": "圣诞表情包比赛：评选获胜者",
+    "ja": "クリスマスミームコンテスト：受賞者の発表"
+   },
+   "where": {
+    "en": "Ukrainian and Russian communities in voice ukrainian, run by samurai.itan. $30 for 3 winners, $20 for a secret task",
+    "tr": "Ukrayna ve Rus toplulukları, voice ukrainian kanalında; düzenleyen samurai.itan. 3 kazanana 30$, gizli görev için 20$",
+    "vi": "Cộng đồng Ukraina và Nga tại kênh voice ukrainian, do samurai.itan tổ chức. 30$ cho 3 người thắng, 20$ cho nhiệm vụ bí mật",
+    "id": "Komunitas Ukraina dan Rusia di voice ukrainian, diadakan samurai.itan. $30 untuk 3 pemenang, $20 untuk tugas rahasia",
+    "ru": "Украинское и русское сообщества в voice ukrainian, проводит samurai.itan. $30 на 3 победителей, $20 за секретное задание",
+    "uk": "Українська та російськомовна спільноти у voice ukrainian, проводить samurai.itan. $30 на 3 переможців, $20 за секретне завдання",
+    "ko": "voice ukrainian 채널의 우크라이나·러시아 커뮤니티, 주최 samurai.itan. 우승자 3명에게 30달러, 비밀 미션에 20달러",
+    "hi": "voice ukrainian में यूक्रेनी और रूसी कम्युनिटी, आयोजक samurai.itan। 3 विजेताओं के लिए $30, सीक्रेट टास्क के लिए $20",
+    "zh": "乌克兰和俄语社区，在 voice ukrainian 频道，由 samurai.itan 组织。3 名获胜者分 30 美元，秘密任务另有 20 美元",
+    "ja": "voice ukrainianでウクライナ・ロシアコミュニティが参加、主催はsamurai.itan。受賞者3名で30ドル、秘密タスクに20ドル"
+   },
+   "url": "https://discord.com/channels/1354818163879182519/1413515509172928552/1583444189197242499"
   }
  ]
 }
