@@ -308,5 +308,16 @@ test('band events are well formed and in every language', async () => {
     assert.ok(/^https:\/\//.test(e.url), 'source link for ' + e.id);
     for (const f of ['h', 'where']) for (const l of langs) assert.ok(e[f]?.[l], `${f}.${l} for ${e.id}`);
     for (const l of langs) assert.ok(!/[—–]/.test(e.h[l] + e.where[l]), 'no long dashes in ' + e.id);
+    if (e.skip) assert.ok(e.every && e.skip.every((d) => /^\d{4}-\d{2}-\d{2}$/.test(d)), 'skip days of ' + e.id);
   }
+});
+
+test('a weekly band entry leaves out its skipped days', async () => {
+  const { bandItems } = await import('../lib/render.mjs');
+  const keep = SEED.band;
+  try {
+    SEED.band = [{ id: 'w', kind: 'ama', every: 7, start: '2026-12-03T18:00Z', mins: 60, skip: ['2026-12-24'], h: { en: 'x' }, where: { en: 'y' }, url: 'https://x.com' }];
+    const days = bandItems(Date.parse('2026-12-22T09:00Z')).map((i) => new Date(i.s).toISOString().slice(0, 10));
+    assert.ok(days.includes('2026-12-17') && days.includes('2026-12-31') && !days.includes('2026-12-24'), days.join());
+  } finally { SEED.band = keep; }
 });
