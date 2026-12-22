@@ -1,0 +1,353 @@
+{
+ "kind": "weekly",
+ "id": "006",
+ "status": "published",
+ "date": "2026-12-22",
+ "range": [
+  "2026-12-15",
+  "2026-12-22"
+ ],
+ "title": {
+  "en": "The Regional Battle has a winner"
+ },
+ "dek": {
+  "en": "The Turkish community wins the Regional Battle, Optimum gives traders four more weeks to lock in an Alpha Partner price and explains in a new blog post why it thinks speed in markets should come from mathematics."
+ },
+ "note": {
+  "en": [
+   "Round two of the Optimum Regional Battle closed on 21 December, and the final table is in. The Turkish community kept the top spot it took in round one, while Hindi climbed to second.",
+   "On the product side, the changes this week were in the fine print of Signal: a later deadline for Alpha Partners, a new market group on the pricing page and a blog post that sets out Optimum's case and its benchmark figures site by site. Every speed figure in this issue is still Optimum's own."
+  ]
+ },
+ "tldr": {
+  "en": [
+   "The Regional Battle ended with Turkish first, then Hindi, Nigerian, General and Indonesian. The 15 TurboCards are to be handed out by the end of the year.",
+   "Signal's Alpha Partner deadline moved from 31 December to 29 January, and the pricing page now lists HIP-4 outcome markets on Hyperliquid.",
+   "Over the week to 22 December, 90.7% of blocks reached Optimum's gateways first, by 224 ms, and stake stood at 3.47 million ETH."
+  ]
+ },
+ "stories": [
+  {
+   "tag": "community",
+   "title": {
+    "en": "The Turkish community wins the Regional Battle"
+   },
+   "body": {
+    "en": "Optimum posted the final results of its Regional Battle in Discord on 21 December, after round two ran from 14 to 21 December. The final leaderboard puts the Turkish community first, Hindi second, Nigerian third, General fourth and Indonesian fifth. Turkish also led round one, but the rest of the table moved: Hindi rose from third to second, Nigerian slipped from second to third, and General and Indonesian swapped fourth and fifth. The prize is 15 TurboCards: five for the winning region, then four, three, two and one, as set out when the battle was announced. Optimum says they will be distributed by the end of the year, with more details to follow. When the battle was first announced, it said the cards would be handed out during each region's Mumbassador AMA or in the chat, and that Mumbassadors would check that winners belong to their region."
+   },
+   "sources": [
+    [
+     "Optimum in Discord #announcements, 21 Dec 2026",
+     "https://discord.com/channels/1354818163879182519/1356459117362807004/1584589919597101141"
+    ],
+    [
+     "Optimum in Discord #announcements, 13 Dec 2026",
+     "https://discord.com/channels/1354818163879182519/1356459117362807004/1581818456347644018"
+    ],
+    [
+     "Optimum in Discord #announcements, 7 Dec 2026",
+     "https://discord.com/channels/1354818163879182519/1356459117362807004/1579435340815401063"
+    ],
+    [
+     "Optimum in Discord #announcements, 25 Nov 2026",
+     "https://discord.com/channels/1354818163879182519/1356459117362807004/1575089547727867935"
+    ]
+   ]
+  },
+  {
+   "tag": "launch",
+   "title": {
+    "en": "More time to become an Alpha Partner"
+   },
+   "body": {
+    "en": "Optimum has moved the Alpha Partner deadline for Signal from 31 December to 29 January. Its pricing page gives the reason: Optimum shipped new endpoints in December, and several trading teams asked for time to run side by side tests over the holidays, so the deadline was moved once. Traders who sign up by 29 January keep their price fixed for three months from their first payment, and those who already joined keep their status. After that date, new sign ups pay standard prices. The same page now lists a third group of Hyperliquid markets next to native perps and trade.xyz's HIP-3 markets: HIP-4, which it describes as Hyperliquid's outcome markets. They come free with a HIP-3 feed, or can be bought on their own for $13 a week for top of book and trades and $42 a week for the full order book. The trader docs do not list a HIP-4 feed yet. The two pages also describe the $1 card trial differently: the pricing page says the 24 hours start when the $1 payment is processed, while the docs say they start when the key first connects and end no later than 14 days after purchase. The weekly prices of the main feeds are unchanged at $168, $189 and $630."
+   },
+   "claim": "company",
+   "sources": [
+    [
+     "Optimum pricing page",
+     "https://www.getoptimum.xyz/pricing"
+    ],
+    [
+     "Optimum docs: Authentication, trial and billing",
+     "https://docs.getoptimum.xyz/traders/authentication"
+    ],
+    [
+     "Optimum docs: Optimum for Traders",
+     "https://docs.getoptimum.xyz/traders/"
+    ]
+   ],
+   "art": {
+    "type": "network",
+    "seed": "s2-alpha-deadline",
+    "nodes": 20
+   }
+  },
+  {
+   "tag": "research",
+   "title": {
+    "en": "Optimum makes its case for global speed"
+   },
+   "body": {
+    "en": "On 21 December Optimum published a blog post titled Markets are global. Speed should be too. It starts from a problem it says a market maker raised: Hyperliquid runs in Tokyo and Robinhood Chain in the US, new venues keep appearing in new regions, and laying dedicated fiber from a desk to each of them takes time and capital. Optimum's answer is to change how data moves over the networks that already exist. Signal codes the data with random linear network coding and sends it over many routes at once, so no single route decides the delivery time. The post ties this to the research of co-founder Muriel Médard and her late collaborator Ralf Kötter. It also gives Optimum's benchmarks in more detail than before. On Hyperliquid, across 4.05 million trades, Signal arrived first on 99.86%, with a median lead of 90 ms in Tokyo, 108 ms in US East and 110 ms in US Midwest; on the slowest 1% of trades the lead grew to 400, 500 and 510 ms. On Robinhood Chain, 767,360 samples over 22 hours, routed from the sequencer to the Tokyo endpoint, showed a median lead of 37 ms, a win rate of 98.8% and a lead of 109 ms on the slowest 1%. The post adds that trials can be extended on request during early access."
+   },
+   "claim": "company",
+   "sources": [
+    [
+     "Optimum blog, 21 Dec 2026",
+     "https://www.getoptimum.xyz/blog/markets-are-global-speed-should-be-too"
+    ],
+    [
+     "Optimum for Traders page",
+     "https://www.getoptimum.xyz/traders"
+    ]
+   ],
+   "art": {
+    "type": "network",
+    "seed": "s3-global-speed",
+    "nodes": 28
+   }
+  },
+  {
+   "tag": "network",
+   "title": {
+    "en": "Mainnet keeps its lead"
+   },
+   "body": {
+    "en": "Across 50,284 slots from 15 to 22 December, 90.7% of blocks reached Optimum's gateways before public observers running the standard network, by a median of 224 ms. The spread between the first and the slowest arrival was 189.7 ms on mump2p against 433.3 ms without it, 2.28 times tighter. These figures compare Optimum's own gateways with public Xatu observers; this week there were 341 gateways and 168 observers. Stake behind the gateways stood at 3.47 million ETH on 22 December, about 2.4 times launch day."
+   },
+   "claim": "company",
+   "sources": [
+    [
+     "Optimum Hub",
+     "https://hub.getoptimum.xyz"
+    ],
+    [
+     "Propagator weekly numbers",
+     "https://propagator.news/weekly/006/#numbers"
+    ]
+   ],
+   "art": {
+    "type": "bars",
+    "items": [
+     {
+      "date": "2026-10-21",
+      "v": 1.42,
+      "show": {
+       "n": 1.42,
+       "d": 2,
+       "unit": "M ETH"
+      }
+     },
+     {
+      "date": "2026-12-22",
+      "v": 3.47,
+      "show": {
+       "n": 3.47,
+       "d": 2,
+       "unit": "M ETH"
+      },
+      "hot": true
+     }
+    ],
+    "max": 4
+   }
+  }
+ ],
+ "pulse": {
+  "window": [
+   "2026-12-15",
+   "2026-12-22"
+  ],
+  "slots": 50284,
+  "spread": {
+   "mump": 189.7,
+   "lib": 433.3,
+   "factor": 2.28
+  },
+  "lead": 224,
+  "accel": 90.7,
+  "over4": {
+   "mump": 55,
+   "lib": 99,
+   "factor": 1.8
+  },
+  "stake": {
+   "now": 3471399,
+   "weekAgo": 3531575,
+   "launch": 1419082,
+   "day": "2026-12-22"
+  },
+  "observers": {
+   "gateways": 341,
+   "xatu": 168
+  },
+  "discord": {
+   "members": 40589,
+   "online": 2438
+  }
+ },
+ "roles": {
+  "items": [
+   {
+    "name": "ecamli",
+    "role": "Optimized"
+   },
+   {
+    "name": "Wazorots",
+    "role": "Refined"
+   },
+   {
+    "name": "GandalfJR",
+    "role": "Refined"
+   },
+   {
+    "name": "𝐴𝓁𝒾𝒶𝓀𝓈𝑒𝒾",
+    "role": "Refined"
+   },
+   {
+    "name": "Jɪsᴀɴ』 𝑀𝓊𝓂",
+    "role": "Refined"
+   },
+   {
+    "name": "USWA",
+    "role": "Refined"
+   },
+   {
+    "name": "Bunny89",
+    "role": "Refined"
+   },
+   {
+    "name": "TIMOTHY-MD🎭👺",
+    "role": "Refined"
+   },
+   {
+    "name": "Chidera",
+    "role": "Refined"
+   },
+   {
+    "name": "Phira ᶻ 𝘇 𐰁",
+    "role": "Refined"
+   },
+   {
+    "name": "clover ♧",
+    "role": "Refined"
+   },
+   {
+    "name": "prem",
+    "role": "Refined"
+   },
+   {
+    "name": "RAZZ",
+    "role": "Refined"
+   },
+   {
+    "name": "dew911",
+    "role": "Refined"
+   },
+   {
+    "name": "mozarella",
+    "role": "Refined"
+   },
+   {
+    "name": "Miss Data Golnoosh",
+    "role": "Refined"
+   },
+   {
+    "name": "Koray",
+    "role": "Refined"
+   },
+   {
+    "name": "A R A F",
+    "role": "Refined"
+   },
+   {
+    "name": "Oldi~mum",
+    "role": "Refined"
+   },
+   {
+    "name": "Kai Zero 🇻🇳",
+    "role": "Refined"
+   },
+   {
+    "name": "JonniNight",
+    "role": "Refined"
+   },
+   {
+    "name": "Tarun ./",
+    "role": "Refined"
+   },
+   {
+    "name": "LoveZayoki",
+    "role": "Refined"
+   },
+   {
+    "name": "Web3Kalito 🪁𓃵𓄋",
+    "role": "Refined"
+   }
+  ],
+  "note": {
+   "en": "Flash posted two role calls in the Optimum Discord this week. On 15 December one member was named Optimized and eleven Refined; on 22 December twelve more were named Refined. Every one of them now has a page and a card on the register."
+  },
+  "src": [
+   "Flash in the Optimum Discord, 15 and 22 Dec 2026",
+   "https://propagator.news/classes/"
+  ]
+ },
+ "builders": [],
+ "claims": [
+  {
+   "claim": {
+    "en": "Signal delivers 99.86% of Hyperliquid trades first, 90 to 110 ms earlier"
+   },
+   "status": "company",
+   "note": {
+    "en": "Optimum's blog post of 21 December: 4.05 million trades, median lead of 90 ms in Tokyo, 108 ms in US East and 110 ms in US Midwest. No independent measurement has been published."
+   }
+  },
+  {
+   "claim": {
+    "en": "Signal is about 37 ms ahead of the public feed on Robinhood Chain"
+   },
+   "status": "company",
+   "note": {
+    "en": "Optimum gives two descriptions of the test: 767,360 samples over 22 hours in the blog post, and 766,800 blocks raced in October on the traders page."
+   }
+  },
+  {
+   "claim": {
+    "en": "Blocks arrive first 90.7% of the time"
+   },
+   "status": "company",
+   "note": {
+    "en": "Optimum's gateways against public Xatu observers, 15 to 22 December, 50,284 slots."
+   }
+  }
+ ],
+ "takePart": [
+  {
+   "text": {
+    "en": "Thinking of trying Signal? Alpha Partners who sign up by 29 January keep their price fixed for three months."
+   },
+   "url": "https://www.getoptimum.xyz/pricing"
+  },
+  {
+   "text": {
+    "en": "Named in a role call? Your card is ready. Add your picture and share it."
+   },
+   "url": "/members/"
+  },
+  {
+   "text": {
+    "en": "Built something about Optimum? Send it in and it joins the community projects."
+   },
+   "url": "/submit/"
+  }
+ ],
+ "og": true,
+ "cover": {
+  "type": "network",
+  "seed": "cover-006",
+  "nodes": 64
+ }
+}
