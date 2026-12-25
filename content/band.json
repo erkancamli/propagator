@@ -34,37 +34,6 @@
    "url": "https://x.com/PhucvinhN1965/status/2126573421320605997"
   },
   {
-   "id": "adfw-1207",
-   "kind": "event",
-   "start": "2026-12-07T00:00Z",
-   "end": "2026-12-10T23:59Z",
-   "h": {
-    "en": "Optimum team at Abu Dhabi Finance Week",
-    "tr": "Optimum ekibi Abu Dhabi Finance Week'te",
-    "vi": "Đội ngũ Optimum tại Abu Dhabi Finance Week",
-    "id": "Tim Optimum di Abu Dhabi Finance Week",
-    "ru": "Команда Optimum на Abu Dhabi Finance Week",
-    "uk": "Команда Optimum на Abu Dhabi Finance Week",
-    "ko": "Abu Dhabi Finance Week의 Optimum 팀",
-    "hi": "Abu Dhabi Finance Week में Optimum टीम",
-    "zh": "Optimum 团队在 Abu Dhabi Finance Week",
-    "ja": "Abu Dhabi Finance WeekにOptimumチーム"
-   },
-   "where": {
-    "en": "Muriel Médard, Sajida Zouarhi, Moritz Grundei and Gary Pike, keen to talk with latency sensitive traders",
-    "tr": "Muriel Médard, Sajida Zouarhi, Moritz Grundei ve Gary Pike, gecikmeye duyarlı işlem yapanlarla görüşmek istiyor",
-    "vi": "Muriel Médard, Sajida Zouarhi, Moritz Grundei và Gary Pike muốn gặp các trader nhạy với độ trễ",
-    "id": "Muriel Médard, Sajida Zouarhi, Moritz Grundei dan Gary Pike ingin ngobrol dengan trader yang peka latensi",
-    "ru": "Muriel Médard, Sajida Zouarhi, Moritz Grundei и Gary Pike ждут трейдеров, для которых важна задержка",
-    "uk": "Muriel Médard, Sajida Zouarhi, Moritz Grundei і Gary Pike чекають на трейдерів, для яких важлива затримка",
-    "ko": "Muriel Médard, Sajida Zouarhi, Moritz Grundei, Gary Pike가 지연에 민감한 트레이더를 만나고 싶어 합니다",
-    "hi": "Muriel Médard, Sajida Zouarhi, Moritz Grundei और Gary Pike लेटेंसी-संवेदनशील ट्रेडर्स से मिलना चाहते हैं",
-    "zh": "Muriel Médard、Sajida Zouarhi、Moritz Grundei 和 Gary Pike 期待与对延迟敏感的交易者交流",
-    "ja": "Muriel Médard、Sajida Zouarhi、Moritz Grundei、Gary Pikeが、レイテンシに敏感なトレーダーとの対話を歓迎"
-   },
-   "url": "https://x.com/get_optimum/status/2129025134048747770"
-  },
-  {
    "id": "battle-r2",
    "kind": "battle",
    "start": "2026-12-14T00:00Z",
@@ -176,16 +145,16 @@
     "ja": "ロシア・ウクライナコミュニティの週例AMA"
    },
    "where": {
-    "en": "voice russia in the Discord, with Mumbassadors vssema and samurai.itan. No AMA on 24 December",
-    "tr": "Discord’da voice russia kanalı, Mumbassador’lar vssema ve samurai.itan ile. 24 Aralık’ta AMA yok",
-    "vi": "Kênh voice russia trên Discord, cùng các Mumbassador vssema và samurai.itan. Không có AMA ngày 24 tháng 12",
-    "id": "voice russia di Discord, bersama Mumbassador vssema dan samurai.itan. Tidak ada AMA pada 24 Desember",
-    "ru": "voice russia в Discord, с Mumbassador vssema и samurai.itan. 24 декабря AMA не будет",
-    "uk": "voice russia у Discord, з Mumbassador vssema і samurai.itan. 24 грудня AMA не буде",
-    "ko": "Discord의 voice russia 채널, Mumbassador vssema·samurai.itan 진행. 12월 24일은 AMA 없음",
-    "hi": "Discord के voice russia में, Mumbassador vssema और samurai.itan के साथ। 24 दिसंबर को AMA नहीं होगा",
-    "zh": "在 Discord 的 voice russia 频道，由 Mumbassador vssema 和 samurai.itan 主持。12 月 24 日暂停一次",
-    "ja": "Discordのvoice russiaにて、Mumbassadorのvssemaとsamurai.itanが担当。12月24日はお休み"
+    "en": "voice russia in the Discord, with Mumbassadors vssema and samurai.itan",
+    "tr": "Discord’da voice russia kanalı, Mumbassador’lar vssema ve samurai.itan ile",
+    "vi": "Kênh voice russia trên Discord, cùng các Mumbassador vssema và samurai.itan",
+    "id": "voice russia di Discord, bersama Mumbassador vssema dan samurai.itan",
+    "ru": "voice russia в Discord, с Mumbassador vssema и samurai.itan",
+    "uk": "voice russia у Discord, з Mumbassador vssema і samurai.itan",
+    "ko": "Discord의 voice russia 채널, Mumbassador vssema·samurai.itan 진행",
+    "hi": "Discord के voice russia में, Mumbassador vssema और samurai.itan के साथ",
+    "zh": "在 Discord 的 voice russia 频道，由 Mumbassador vssema 和 samurai.itan 主持",
+    "ja": "Discordのvoice russiaにて、Mumbassadorのvssemaとsamurai.itanが担当"
    },
    "url": "https://x.com/vssema11/status/2133240932610781187",
    "skip": [
