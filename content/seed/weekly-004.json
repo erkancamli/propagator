@@ -1,0 +1,248 @@
+{
+ "kind": "weekly",
+ "id": "004",
+ "status": "published",
+ "date": "2026-12-08",
+ "range": [
+  "2026-12-01",
+  "2026-12-08"
+ ],
+ "title": {
+  "en": "Signal goes live"
+ },
+ "dek": {
+  "en": "Optimum opens its trading feeds to early access, the network keeps its lead and the Turkish community wins the first round of the Regional Battle."
+ },
+ "note": {
+  "en": [
+   "A week ago the trading product was a set of draft pages. On 7 December it shipped under a new name, Optimum Signal, with live feeds for Hyperliquid and Robinhood Chain and a one dollar trial.",
+   "Every speed figure in this issue comes from Optimum itself; nobody outside the company has published a measurement of Signal yet. On the network the numbers held steady, and in the community the first round of the Regional Battle has a winner."
+  ]
+ },
+ "tldr": {
+  "en": [
+   "Optimum Signal opened for early access on 7 December with feeds for Hyperliquid and Robinhood Chain. Optimum says its Hyperliquid feed delivers trades 90 to 110 ms faster than the public API.",
+   "Over the week to 8 December, 91.7% of blocks reached Optimum's gateways first, by 232 ms. The stake behind them stood at about 3.40 million ETH.",
+   "Turkish won round one of the Optimum Regional Battle, ahead of Nigerian, Hindi, Indonesian and General. Round two runs from 14 to 21 December."
+  ]
+ },
+ "stories": [
+  {
+   "tag": "launch",
+   "title": {
+    "en": "Optimum Signal opens to traders"
+   },
+   "body": {
+    "en": "The trading product previewed last week as Optimum for Traders went live on 7 December as Optimum Signal, open for early access. In the Optimum Discord, the team said the Hyperliquid feed comes with top of book and full book options and delivers trades 90 to 110 ms faster than the public API, with endpoints in Tokyo and the US. The Robinhood Chain feed carries transactions in the order the sequencer sets them and, by Optimum's count, beats the official feed by 37 ms, with a Tokyo endpoint and a US one coming soon. Each feed has a one dollar trial for 24 hours, then daily, weekly and monthly plans that Optimum says cost about half what competitors charge. A press release the same day gave wider figures: across nearly 5 million trades and blocks, Signal arrived ahead of competing routes in more than 99% of observations in Tokyo and the US, and on Robinhood Chain it delivered blocks 17.1 ms faster than other low latency routes. The two Robinhood Chain numbers are measured against different baselines. The release also named Gary Pike, formerly head of trading at Stillman Digital, as Optimum's Crypto Trading and Markets Lead, and quoted Muriel Médard: \"After proving our network coding layer on Ethereum, Signal brings that same speed and post-quantum readiness straight to trading desks.\" The methodology is available only on request, and no independent measurement has been published."
+   },
+   "claim": "company",
+   "sources": [
+    [
+     "Optimum in Discord #announcements, 7 Dec 2026",
+     "https://discord.com/channels/1354818163879182519/1356459117362807004/1579539760689447033"
+    ],
+    [
+     "Optimum press release via GlobeNewswire, 7 Dec 2026",
+     "https://www.globenewswire.com/news-release/2026/12/07/3416704/0/en/optimum-launches-signal-bringing-institutional-speed-to-trading-firms-of-all-sizes-on-hyperliquid-robinhood.html"
+    ]
+   ],
+   "art": {
+    "type": "network",
+    "seed": "s1-signal-launch",
+    "nodes": 28
+   }
+  },
+  {
+   "tag": "network",
+   "title": {
+    "en": "Mainnet keeps its lead"
+   },
+   "body": {
+    "en": "Across 50,280 slots from 1 to 8 December, 91.7% of blocks reached Optimum's gateways before public observers running the standard network, by a median of 232 ms. The spread between the first and the slowest arrival was 175.7 ms on mump2p against 401 ms without it, 2.28 times tighter. These figures compare Optimum's own gateways with public Xatu observers; this week there were 336 gateways and 183 observers. Stake behind the gateways stood at 3.40 million ETH on 8 December, 0.8% below a week earlier and about 2.4 times launch day."
+   },
+   "claim": "company",
+   "sources": [
+    [
+     "Optimum Hub",
+     "https://hub.getoptimum.xyz"
+    ],
+    [
+     "Propagator weekly numbers",
+     "https://propagator.news/weekly/004/#numbers"
+    ]
+   ],
+   "art": {
+    "type": "bars",
+    "items": [
+     {
+      "date": "2026-10-21",
+      "v": 1.42,
+      "show": {
+       "n": 1.42,
+       "d": 2,
+       "unit": "M ETH"
+      }
+     },
+     {
+      "date": "2026-12-01",
+      "v": 3.43,
+      "show": {
+       "n": 3.43,
+       "d": 2,
+       "unit": "M ETH"
+      }
+     },
+     {
+      "date": "2026-12-08",
+      "v": 3.4,
+      "show": {
+       "n": 3.4,
+       "d": 2,
+       "unit": "M ETH"
+      },
+      "hot": true
+     }
+    ],
+    "max": 4
+   }
+  },
+  {
+   "tag": "community",
+   "title": {
+    "en": "Turkish takes round one"
+   },
+   "body": {
+    "en": "The results of the first round of the Optimum Regional Battle, which ran from 30 November to 7 December, were posted in the Optimum Discord on 7 December. Turkish came first, followed by Nigerian, Hindi, Indonesian and General. No TurboCards change hands yet: all 15 will be raffled after round two, which runs from 14 to 21 December and gives every region another chance to climb. The rules have not changed: hold the Observer role, be active in your region's chat and post two tweets in #community-tweets."
+   },
+   "sources": [
+    [
+     "Optimum in Discord #announcements, 7 Dec 2026",
+     "https://discord.com/channels/1354818163879182519/1356459117362807004/1579435340815401063"
+    ],
+    [
+     "Issue 002, the rules",
+     "https://propagator.news/weekly/002/"
+    ]
+   ]
+  }
+ ],
+ "pulse": {
+  "window": [
+   "2026-12-01",
+   "2026-12-08"
+  ],
+  "slots": 50280,
+  "spread": {
+   "mump": 175.7,
+   "lib": 401,
+   "factor": 2.28
+  },
+  "lead": 232,
+  "accel": 91.7,
+  "over4": {
+   "mump": 35,
+   "lib": 72,
+   "factor": 2.1
+  },
+  "stake": {
+   "now": 3398726,
+   "weekAgo": 3427264,
+   "launch": 1419082,
+   "day": "2026-12-08"
+  },
+  "observers": {
+   "gateways": 336,
+   "xatu": 183
+  },
+  "discord": {
+   "members": 40787,
+   "online": 2524
+  }
+ },
+ "roles": {
+  "items": [
+   { "name": "BlockWeb ♾", "role": "Chronicler" },
+   { "name": "Baster", "role": "Chronicler" },
+   { "name": "nozara", "role": "Refined" },
+   { "name": "𝓝𝓲𝒸𝒆 𒀭💦", "role": "Refined" },
+   { "name": "Rango :) 🦎", "role": "Refined" },
+   { "name": "M E H E D I ✨", "role": "Refined" },
+   { "name": "0xBURAK || MUM", "role": "Refined" },
+   { "name": "! 𝐀𝐒𝐀𝐃 𝐌𝐀𝐋𝐈𝐊", "role": "Refined" },
+   { "name": "beaned ୨ৎ", "role": "Refined" },
+   { "name": "vangle", "role": "Refined" },
+   { "name": "DOJA | MUM", "role": "Refined" },
+   { "name": "Freda", "role": "Refined" },
+   { "name": "cryptocafe", "role": "Refined" },
+   { "name": "Z E O N 💕 MUM", "role": "Refined" },
+   { "name": "! DXTS", "role": "Refined" },
+   { "name": "saze", "role": "Refined" },
+   { "name": "jarekua", "role": "Refined" },
+   { "name": ".𝔼𝕝𝕝_ᴷᵗʰᵛ⟭⟬ ♾", "role": "Refined" },
+   { "name": "Ferryfadillah", "role": "Refined" }
+  ],
+  "note": {
+   "en": "Flash posted this week's upgrades in the Optimum Discord on 8 December: two new Chroniclers and seventeen new Refined members. Every one of them now has a page and a card on the register."
+  },
+  "src": [
+   "Flash in the Optimum Discord, 8 Dec 2026",
+   "https://propagator.news/class/2026-12-08/"
+  ]
+ },
+ "builders": [],
+ "claims": [
+  {
+   "claim": {
+    "en": "Signal delivers Hyperliquid trades 90 to 110 ms faster than the public API"
+   },
+   "status": "company",
+   "note": {
+    "en": "Optimum's launch announcement in Discord, 7 December. The methodology is available on request and no independent measurement has been published."
+   }
+  },
+  {
+   "claim": {
+    "en": "Signal is ahead on Robinhood Chain by 37 ms, or by 17.1 ms"
+   },
+   "status": "company",
+   "note": {
+    "en": "Both figures are Optimum's: 37 ms against the official feed in the Discord announcement, 17.1 ms against other low latency routes in the press release."
+   }
+  },
+  {
+   "claim": {
+    "en": "Blocks arrive first 91.7% of the time"
+   },
+   "status": "company",
+   "note": {
+    "en": "Optimum's gateways against public Xatu observers, 1 to 8 December, 50,280 slots."
+   }
+  }
+ ],
+ "takePart": [
+  {
+   "text": {
+    "en": "Round two of the Regional Battle runs from 14 to 21 December: take the Observer role, be active in your region's chat and post two tweets in #community-tweets."
+   },
+   "url": "https://discord.gg/getoptimum"
+  },
+  {
+   "text": {
+    "en": "Named in a role call? Your card is ready. Add your picture and share it."
+   },
+   "url": "/members/"
+  },
+  {
+   "text": {
+    "en": "Built something about Optimum? Send it in and it joins the community projects."
+   },
+   "url": "/submit/"
+  }
+ ],
+ "og": true,
+ "cover": {
+  "type": "network",
+  "seed": "cover-004",
+  "nodes": 64
+ }
+}

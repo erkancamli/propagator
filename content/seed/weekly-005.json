@@ -1,0 +1,276 @@
+{
+ "kind": "weekly",
+ "id": "005",
+ "status": "published",
+ "date": "2026-12-15",
+ "range": [
+  "2026-12-08",
+  "2026-12-15"
+ ],
+ "title": {
+  "en": "Signal fills in the details"
+ },
+ "dek": {
+  "en": "A week after launch, the Signal docs and pricing spell out four regions, a benchmark you can run yourself and what a seat costs, while round two of the Regional Battle gets under way."
+ },
+ "note": {
+  "en": [
+   "Last week Optimum Signal opened for early access. This week was about the fine print: Optimum tried its own trader docs with a trial key, logged eight fixes and closed them a day later.",
+   "The docs and the pricing page now answer the questions a trading desk asks first: where the endpoints are, how to check the speed claim on your own machine and what happens after the one dollar trial. Every speed figure is still Optimum's own; the coverage that followed the launch repeated those numbers and ran no test of its own."
+  ]
+ },
+ "tldr": {
+  "en": [
+   "Both Signal feeds are now served from Tokyo, Washington D.C., Columbus in Ohio and London, and the docs give a script to compare Signal with the public feed on your own host.",
+   "The pricing page lists self serve plans from $168 a week, and Alpha Partners who join by 31 December keep their price for three months.",
+   "Over the week to 15 December, 91.7% of blocks reached Optimum's gateways first, by 227 ms. Round two of the Regional Battle runs until 21 December."
+  ]
+ },
+ "stories": [
+  {
+   "tag": "dev",
+   "title": {
+    "en": "Signal docs catch up with the trial"
+   },
+   "body": {
+    "en": "On 9 December an issue opened in Optimum's public docs repository reported a hands on trial of the Hyperliquid, trade.xyz HIP-3 and Robinhood Chain docs, made with a trial key on 8 December. It listed eight docs fixes, among them that the live connection limit counts per feed across every region, how to measure latency, a published benchmark method and script, and how long the trial lasts and how to cancel it. All eight were marked done and the issue was closed on 10 December. The trader docs now show the result. Both feeds are served from four regions: Tokyo, Washington D.C., Columbus in Ohio and London. The launch post on 7 December had named Tokyo and the US for Hyperliquid and Tokyo alone for Robinhood Chain, with a US endpoint to follow. A new benchmark page explains how to compare arrival times on the machine you trade from, with Python scripts that match the same trade or block on both feeds and print the median gap. A one command benchmark tool is listed as coming soon."
+   },
+   "sources": [
+    [
+     "Issue 76 in getoptimum/docs, 9 to 10 Dec 2026",
+     "https://github.com/getoptimum/docs/issues/76"
+    ],
+    [
+     "Optimum docs: Optimum for Traders",
+     "https://docs.getoptimum.xyz/traders/"
+    ],
+    [
+     "Optimum docs: Endpoints",
+     "https://docs.getoptimum.xyz/traders/endpoints"
+    ],
+    [
+     "Optimum docs: Benchmark",
+     "https://docs.getoptimum.xyz/traders/benchmark"
+    ],
+    [
+     "Optimum in Discord #announcements, 7 Dec 2026",
+     "https://discord.com/channels/1354818163879182519/1356459117362807004/1579539760689447033"
+    ]
+   ],
+   "art": {
+    "type": "network",
+    "seed": "s1-signal-docs",
+    "nodes": 24
+   }
+  },
+  {
+   "tag": "launch",
+   "title": {
+    "en": "What a Signal seat costs"
+   },
+   "body": {
+    "en": "The pricing page now lists the self serve plans by the week: $168 for the Robinhood Chain sequencer feed, $189 for Hyperliquid top of book and trades and $630 for the full Hyperliquid order book, each with two live connections included. Hyperliquid's own perp markets and trade.xyz's HIP-3 markets are sold as separate feeds. The docs give the monthly prices as $400, $450 and $1,500. Paying by card starts with a one dollar test of 24 hours, which begins when the key first connects and ends no later than 14 days after purchase; if the key never connects, the period price is not charged, and after a test that did connect it is charged automatically. Paying in USDC is a prepayment with no test. Traders who join as Alpha Partners by 31 December keep their price fixed for three months. The traders page sets out Optimum's own benchmarks: on Robinhood Chain a median lead of about 37 ms over the public feed across 766,800 blocks in October, and on Hyperliquid 99.86% of 4.05 million trades first, about 100 ms earlier, at five sites in November. In the days after the launch, crypto.news, CapWolf, CoinAlertNews and The Daily Scout covered Signal; all of them repeated Optimum's figures and none published a measurement of its own."
+   },
+   "claim": "company",
+   "sources": [
+    [
+     "Optimum pricing page",
+     "https://www.getoptimum.xyz/pricing"
+    ],
+    [
+     "Optimum for Traders page",
+     "https://www.getoptimum.xyz/traders"
+    ],
+    [
+     "Optimum docs: Authentication, trial and billing",
+     "https://docs.getoptimum.xyz/traders/authentication"
+    ],
+    [
+     "crypto.news, 7 Dec 2026",
+     "https://crypto.news/optimum-signal-hyperliquid-market-data/"
+    ],
+    [
+     "CoinAlertNews, 8 Dec 2026",
+     "https://coinalertnews.com/news/2026/12/08/optimum-signal-hyperliquid-feed"
+    ],
+    [
+     "The Daily Scout, 10 Dec 2026",
+     "https://thedailyscout.com/s/oYisCFOKJkI"
+    ]
+   ],
+   "art": {
+    "type": "network",
+    "seed": "s2-signal-pricing",
+    "nodes": 20
+   }
+  },
+  {
+   "tag": "network",
+   "title": {
+    "en": "Mainnet holds steady"
+   },
+   "body": {
+    "en": "Across 50,220 slots from 8 to 15 December, 91.7% of blocks reached Optimum's gateways before public observers running the standard network, by a median of 227 ms. The spread between the first and the slowest arrival was 193.6 ms on mump2p against 418 ms without it, 2.16 times tighter. These figures compare Optimum's own gateways with public Xatu observers; this week there were 332 gateways and 181 observers. Stake behind the gateways stood at 3.40 million ETH on 15 December, almost unchanged from a week earlier and about 2.4 times launch day."
+   },
+   "claim": "company",
+   "sources": [
+    [
+     "Optimum Hub",
+     "https://hub.getoptimum.xyz"
+    ],
+    [
+     "Propagator weekly numbers",
+     "https://propagator.news/weekly/005/#numbers"
+    ]
+   ],
+   "art": {
+    "type": "bars",
+    "items": [
+     {
+      "date": "2026-10-21",
+      "v": 1.42,
+      "show": {
+       "n": 1.42,
+       "d": 2,
+       "unit": "M ETH"
+      }
+     },
+     {
+      "date": "2026-12-08",
+      "v": 3.4,
+      "show": {
+       "n": 3.4,
+       "d": 2,
+       "unit": "M ETH"
+      }
+     },
+     {
+      "date": "2026-12-15",
+      "v": 3.4,
+      "show": {
+       "n": 3.4,
+       "d": 2,
+       "unit": "M ETH"
+      },
+      "hot": true
+     }
+    ],
+    "max": 4
+   }
+  },
+  {
+   "tag": "community",
+   "title": {
+    "en": "Round two of the Regional Battle"
+   },
+   "body": {
+    "en": "The second round of the Optimum Regional Battle opened on 14 December and runs until 21 December. Turkish leads after round one, ahead of Nigerian, Hindi, Indonesian and General, but every region gets another chance to climb. The 15 TurboCards will be raffled after round two: five for the most active region, then four, three, two and one. To take part, hold the Observer role, be active in your region's chat and post two tweets in #community-tweets tagged #optimumregionalbattle or #optimumtech."
+   },
+   "sources": [
+    [
+     "Optimum in Discord #announcements, 25 Nov 2026",
+     "https://discord.com/channels/1354818163879182519/1356459117362807004/1575089547727867935"
+    ],
+    [
+     "Optimum in Discord #announcements, 7 Dec 2026",
+     "https://discord.com/channels/1354818163879182519/1356459117362807004/1579435340815401063"
+    ]
+   ]
+  }
+ ],
+ "pulse": {
+  "window": [
+   "2026-12-08",
+   "2026-12-15"
+  ],
+  "slots": 50220,
+  "spread": {
+   "mump": 193.6,
+   "lib": 418,
+   "factor": 2.16
+  },
+  "lead": 227,
+  "accel": 91.7,
+  "over4": {
+   "mump": 54,
+   "lib": 89,
+   "factor": 1.6
+  },
+  "stake": {
+   "now": 3401487,
+   "weekAgo": 3398726,
+   "launch": 1419082,
+   "day": "2026-12-15"
+  },
+  "observers": {
+   "gateways": 332,
+   "xatu": 181
+  },
+  "discord": {
+   "members": 40674,
+   "online": 2451
+  }
+ },
+ "roles": {
+  "items": [],
+  "note": {
+   "en": "No new role call reached the register this week. The latest, from 8 December, named two Chroniclers and seventeen Refined members and is in issue 004."
+  }
+ },
+ "builders": [],
+ "claims": [
+  {
+   "claim": {
+    "en": "Signal is about 37 ms ahead of the public feed on Robinhood Chain"
+   },
+   "status": "company",
+   "note": {
+    "en": "Optimum's traders page: median lead across 766,800 blocks, raced in October 2026. No independent measurement has been published."
+   }
+  },
+  {
+   "claim": {
+    "en": "Signal delivers 99.86% of Hyperliquid trades first, about 100 ms earlier"
+   },
+   "status": "company",
+   "note": {
+    "en": "Optimum's traders page: 4.05 million trades in six coins at five benchmark sites, November 2026. The docs now give a script to check it on your own host."
+   }
+  },
+  {
+   "claim": {
+    "en": "Blocks arrive first 91.7% of the time"
+   },
+   "status": "company",
+   "note": {
+    "en": "Optimum's gateways against public Xatu observers, 8 to 15 December, 50,220 slots."
+   }
+  }
+ ],
+ "takePart": [
+  {
+   "text": {
+    "en": "Round two of the Regional Battle runs until 21 December: take the Observer role, be active in your region's chat and post two tweets in #community-tweets."
+   },
+   "url": "https://discord.gg/getoptimum"
+  },
+  {
+   "text": {
+    "en": "Trading on Hyperliquid or Robinhood Chain? The benchmark page shows how to test Signal against the public feed on your own machine."
+   },
+   "url": "https://docs.getoptimum.xyz/traders/benchmark"
+  },
+  {
+   "text": {
+    "en": "Built something about Optimum? Send it in and it joins the community projects."
+   },
+   "url": "/submit/"
+  }
+ ],
+ "og": true,
+ "cover": {
+  "type": "network",
+  "seed": "cover-005",
+  "nodes": 64
+ }
+}
